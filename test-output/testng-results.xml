@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-18T18:07:26 IST" name="Default suite" finished-at="2026-03-18T18:10:37 IST" duration-ms="191433">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-03-18T18:07:26 IST" name="Default test" finished-at="2026-03-18T18:10:37 IST" duration-ms="191433">
+      <class name="TESTRUNNER.AppTest">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:07:26 IST" name="setUpClass" finished-at="2026-03-18T18:07:27 IST" duration-ms="536" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@76134b9b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:07:27 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:07:56 IST" duration-ms="29303" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I user enter multiple stock items"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:07:56 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:08:16 IST" duration-ms="20254" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I user enter multiple stock items"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:08:16 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:08:41 IST" duration-ms="24372" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I user enter multiple stock items"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:08:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:08:54 IST" duration-ms="13233" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I User fill all supplier details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:08:54 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:09:07 IST" duration-ms="13704" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I User fill all supplier details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:09:07 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:09:25 IST" duration-ms="17314" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I User fill all supplier details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:09:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:09:38 IST" duration-ms="13294" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I User fill all supplier details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:09:38 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:09:53 IST" duration-ms="14422" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I user fill all the customer details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:09:53 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:10:10 IST" duration-ms="17649" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I user fill all the customer details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:10:10 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:10:24 IST" duration-ms="14166" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I user fill all the customer details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:10:24 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-03-18T18:10:37 IST" duration-ms="13120" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["As I user fill all the customer details"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Stock Accounting management"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:TESTRUNNER.AppTest@399c4be1]" started-at="2026-03-18T18:10:37 IST" name="tearDownClass" finished-at="2026-03-18T18:10:37 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- TESTRUNNER.AppTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
